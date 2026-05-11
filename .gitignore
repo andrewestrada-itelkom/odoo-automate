@@ -1,0 +1,57 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Odoo
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+ENV/
+env/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevrc
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+~$*
+.#*
+
+# Node (n8n, etc)
+node_modules/
+
+# OS files
+.DS_Store
+.DS_Store?
+
+# Confidential
+*.pem
+*.key
+credentials*
+secrets*
+.env*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
